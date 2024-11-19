@@ -5,6 +5,5 @@ This section of an XBF file contains data on
 - Effects
 - Particle Emitters
 
-A pattern for [ImHex](https://github.com/WerWolv/ImHex):  
-https://gist.github.com/Lunaji/c096127f21a3b0138d33d6eb71ba2f4c
+See [here](https://gist.github.com/Lunaji/c096127f21a3b0138d33d6eb71ba2f4c) for a pattern file.
 
